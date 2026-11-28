@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 public class Q11_JaggedTriangle {
     public static void main(String[] args) {
         int n = 4;                       // number of rows
