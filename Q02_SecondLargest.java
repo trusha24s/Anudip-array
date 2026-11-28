@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 public class Q02_SecondLargest {
     public static void main(String[] args) {
         int[] arr = {12, 35, 1, 10, 34, 1};
