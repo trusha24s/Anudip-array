@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 public class Q09_MultiplyMatrices {
     public static void main(String[] args) {
         int[][] a = {{1, 2, 3}, {4, 5, 6}};      // 2x3
