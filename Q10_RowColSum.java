@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 public class Q10_RowColSum {
     public static void main(String[] args) {
         int[][] m = {
