@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 public class Q12_HollowMatrix {
     public static void main(String[] args) {
         int n = 5;
