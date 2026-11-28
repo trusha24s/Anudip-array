@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 public class Q08_TransposeMatrix {
     public static void main(String[] args) {
         int[][] m = {
