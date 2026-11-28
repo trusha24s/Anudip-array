@@ -1,7 +1,4 @@
-/**
- * Day 3 - Arrays Lab
- * Author: pragati
- */
+
 import java.util.HashSet;
 
 public class Q03_FindDuplicates {
